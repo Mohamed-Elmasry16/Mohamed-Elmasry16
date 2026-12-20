@@ -27,7 +27,7 @@
 <circle cx="60" cy="278" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
 <text x="78" y="283" class="m" font-size="13" font-weight="400" fill="#B8C0DC">git</text>
 <circle cx="170" cy="330" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
-<text x="170" y="360" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">typescript</text>
+<text x="154" y="362" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">typescript</text>
 <circle cx="240" cy="330" r="16" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="14;24;14" dur="2.8s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.00s" repeatCount="indefinite"/></circle>
 <circle cx="240" cy="330" r="14" fill="#FFFFFF"/><circle cx="240" cy="330" r="7" fill="#FFD43B"/>
 <text x="222" y="312" class="m" font-size="14" font-weight="700" text-anchor="end" fill="#FFFFFF">python</text>
@@ -68,7 +68,7 @@
 <circle cx="770" cy="500" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
 <text x="770" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">groq</text>
 <circle cx="685" cy="500" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
-<text x="685" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">hf inference</text>
+<text x="685" y="480" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">hf inference</text>
 <circle cx="600" cy="500" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
 <text x="600" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">qwen local</text>
 <circle cx="470" cy="600" r="14" fill="#FFFFFF"/><circle cx="470" cy="600" r="7" fill="#070B1E"/>

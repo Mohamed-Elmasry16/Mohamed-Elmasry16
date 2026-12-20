@@ -19,7 +19,7 @@
 <div align="center">
   <a href="https://github.com/Mohamed-Elmasry16/vlm-ensemble-osr"><img src="https://img.shields.io/badge/01-vlm--ensemble--osr-0A102B?style=flat-square&labelColor=1B23D6" alt="vlm-ensemble-osr" /></a>
   <a href="https://recovera-copilot.vercel.app"><img src="https://img.shields.io/badge/02-Recovera--Copilot%20%E2%86%97%20LIVE-0A102B?style=flat-square&labelColor=FFD43B" alt="Recovera Copilot Live" /></a>
-  <a href="https://github.com/Mohamed-Elmasry16/LLM-from-scratch"><img src="https://img.shields.io/badge/03-LLM--from--scratch-0A102B?style=flat-square&labelColor=1B23D6" alt="LLM-from-scratch" /></a>
+  <a href="https://github.com/Mohamed-Elmasry16/LLM-from-scratch"><img src="https://img.shields.io/badge/03-LLM--from--scratch-0A102B?style=flat-square&labelColor=1B23D6" alt="LLM-from-scratch" /></a><br />
   <a href="https://github.com/Mohamed-Elmasry16/Estatio-AI"><img src="https://img.shields.io/badge/04-Estatio--AI-0A102B?style=flat-square&labelColor=1B23D6" alt="Estatio-AI" /></a>
   <a href="https://github.com/Mohamed-Elmasry16/Advanced-RAG-Pipeline"><img src="https://img.shields.io/badge/05-Advanced--RAG--Pipeline-0A102B?style=flat-square&labelColor=1B23D6" alt="Advanced-RAG-Pipeline" /></a>
   <a href="https://github.com/Mohamed-Elmasry16/Telecom_churn_project"><img src="https://img.shields.io/badge/06-Telecom__churn__project-0A102B?style=flat-square&labelColor=1B23D6" alt="Telecom_churn_project" /></a>
@@ -51,9 +51,7 @@
         <sub>Automated ETL &amp; Deep Forecasting</sub>
       </td>
       <td align="center" width="33%">
-        <strong>B.Sc. Computer Science</strong><br />
-        <sub>El Shorouk Academy · <code>2019 – 2023</code></sub><br />
-        <sub>Grade: Very Good · ECHO (Excellent)</sub>
+        <strong>B.Sc. Computer Science</strong><br /><sub>El Shorouk · <code>2019&#8209;2023</code></sub><br /><sub>Very Good · ECHO (Excellent)</sub>
       </td>
     </tr>
   </table>

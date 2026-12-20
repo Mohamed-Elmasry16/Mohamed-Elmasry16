@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="162" viewBox="0 0 900 162" role="img" aria-label="3-Layer Technical Architecture Stack">
+  <rect width="900" height="162" fill="transparent" />
+  <rect x="0.5" y="16" width="899" height="38" rx="8" fill="#10141D" stroke="#222A39" stroke-width="1" />
+  <rect x="12" y="26" width="4" height="18" rx="2" fill="#38BDF8" />
+  <text x="28" y="39" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">L3 · INTERFACE &amp; CLOUD</text>
+  <line x1="250" y1="24" x2="250" y2="46" stroke="#222A39" stroke-width="1" />
+  <text x="268" y="39" fill="#C8D2E0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Next.js · React · TypeScript · Streamlit · PySide6 · Vercel</text>
+  <rect x="0.5" y="64" width="899" height="38" rx="8" fill="#10141D" stroke="#222A39" stroke-width="1" />
+  <rect x="12" y="74" width="4" height="18" rx="2" fill="#F05A28" />
+  <text x="28" y="87" fill="#F05A28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">L2 · AI, VLMs &amp; AGENTS</text>
+  <line x1="250" y1="72" x2="250" y2="94" stroke="#222A39" stroke-width="1" />
+  <text x="268" y="87" fill="#C8D2E0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">PyTorch · CLIP / SigLIP / EVA02 · LangChain · FastAPI · scikit-learn · XGBoost</text>
+  <rect x="0.5" y="112" width="899" height="38" rx="8" fill="#10141D" stroke="#222A39" stroke-width="1" />
+  <rect x="12" y="122" width="4" height="18" rx="2" fill="#10B981" />
+  <text x="28" y="135" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">L1 · DATA &amp; VECTOR INFRA</text>
+  <line x1="250" y1="120" x2="250" y2="142" stroke="#222A39" stroke-width="1" />
+  <text x="268" y="135" fill="#C8D2E0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">PostgreSQL · pgvector · Supabase · ChromaDB · SQLite FTS5 · GitHub Actions</text>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 910" width="1060" height="910" role="img" aria-label="Toolbox as a metro map: lines are fields, stations are tools, rings are tools shared between lines">
+<title>Toolbox</title>
+<defs>
+  <style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s{font-family:Georgia,serif;font-style:italic}</style>
+  <pattern id="tbGrid-light" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1B23D6" stroke-opacity=".06"/></pattern>
+</defs>
+<rect width="1060" height="910" rx="14" fill="#F4F1E8"/><rect width="1060" height="910" rx="14" fill="url(#tbGrid-light)"/>
+<text x="32" y="64" class="s" font-size="46" fill="#111538">Toolbox</text>
+<text x="34" y="96" class="m" font-size="14" fill="#555C87">lines are fields · stations are tools · rings are shared</text>
+<circle cx="640" cy="62" r="11" fill="#FAF8F3" stroke="#C97A00" stroke-width="3"/><text x="660" y="67" class="m" font-size="14" fill="#111538">daily driver</text>
+<circle cx="790" cy="62" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/><text x="806" y="67" class="m" font-size="14" fill="#555C87">in the kit</text>
+<circle cx="912" cy="62" r="12" fill="#111538"/><circle cx="912" cy="62" r="6" fill="#FAF8F3"/><text x="932" y="67" class="m" font-size="14" fill="#555C87">shared</text>
+<path d="M60 190 L60.0 207.5 Q60 225 60.0 247.0 L60.0 256.0 Q60 278 60.0 289.0 L60.0 289.0 Q60 300 75.0 315.0 L75.0 315.0 Q90 330 112.0 330.0 L148.0 330.0 Q170 330 192.0 330.0 L240 330" fill="none" stroke="#C97A00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 330 L274.4 295.6 Q290 280 312.0 280.0 L318.0 280.0 Q340 280 362.0 280.0 L408.0 280.0 Q430 280 452.0 280.0 L498.0 280.0 Q520 280 542.0 280.0 L548.0 280.0 Q570 280 585.6 295.6 L604.4 314.4 Q620 330 635.6 314.4 L654.4 295.6 Q670 280 692.0 280.0 L738.0 280.0 Q760 280 782.0 280.0 L828.0 280.0 Q850 280 872.0 280.0 L918.0 280.0 Q940 280 957.5 280.0 L975 280" fill="none" stroke="#15803D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 400 L224.4 345.6 Q240 330 255.6 345.6 L274.4 364.4 Q290 380 312.0 380.0 L318.0 380.0 Q340 380 362.0 380.0 L408.0 380.0 Q430 380 452.0 380.0 L498.0 380.0 Q520 380 542.0 380.0 L548.0 380.0 Q570 380 585.6 364.4 L604.4 345.6 Q620 330 635.6 345.6 L654.4 364.4 Q670 380 692.0 380.0 L738.0 380.0 Q760 380 782.0 380.0 L828.0 380.0 Q850 380 872.0 380.0 L918.0 380.0 Q940 380 960.0 380.0 L960.0 380.0 Q980 380 995.0 395.0 L995.0 395.0 Q1010 410 1010.0 432.0 L1010.0 448.0 Q1010 470 995.0 485.0 L995.0 485.0 Q980 500 960.0 500.0 L960.0 500.0 Q940 500 918.0 500.0 L877.0 500.0 Q855 500 833.0 500.0 L792.0 500.0 Q770 500 748.0 500.0 L707.0 500.0 Q685 500 663.0 500.0 L622.0 500.0 Q600 500 585.0 500.0 L585.0 500.0 Q570 500 554.4 515.6 L470 600" fill="none" stroke="#DC2626" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 600 L138.0 600.0 Q160 600 182.0 600.0 L218.0 600.0 Q240 600 262.0 600.0 L298.0 600.0 Q320 600 342.0 600.0 L373.0 600.0 Q395 600 417.0 600.0 L448.0 600.0 Q470 600 492.0 600.0 L538.0 600.0 Q560 600 582.0 600.0 L628.0 600.0 Q650 600 672.0 600.0 L750 600" fill="none" stroke="#0284C7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750 600 L695.6 654.4 Q680 670 658.0 670.0 L652.0 670.0 Q630 670 608.0 670.0 L557.0 670.0 Q535 670 513.0 670.0 L462.0 670.0 Q440 670 418.0 670.0 L367.0 670.0 Q345 670 323.0 670.0 L300 670" fill="none" stroke="#EA580C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 800 L153.0 800.0 Q175 800 197.0 800.0 L223.0 800.0 Q245 800 267.0 800.0 L308.0 800.0 Q330 800 352.0 800.0 L393.0 800.0 Q415 800 437.0 800.0 L478.0 800.0 Q500 800 522.0 800.0 L528.0 800.0 Q550 800 565.6 815.6 L594.4 844.4 Q610 860 632.0 860.0 L678.0 860.0 Q700 860 722.0 860.0 L790 860" fill="none" stroke="#DB2777" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="31.0" y="145" width="58" height="30" rx="15" fill="#C97A00"/><text x="60.0" y="165" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FAF8F3">Core</text>
+<rect x="985" y="265" width="41" height="30" rx="15" fill="#15803D"/><text x="1005.5" y="285" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FAF8F3">ML</text>
+<rect x="72" y="385" width="92" height="30" rx="15" fill="#DC2626"/><text x="118.0" y="405" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FAF8F3">AI &amp; LLM</text>
+<rect x="20" y="585" width="84" height="30" rx="15" fill="#0284C7"/><text x="62.0" y="605" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FAF8F3">Backend</text>
+<rect x="249" y="655" width="41" height="30" rx="15" fill="#EA580C"/><text x="269.5" y="675" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FAF8F3">BI</text>
+<rect x="14" y="785" width="101" height="30" rx="15" fill="#DB2777"/><text x="64.5" y="805" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FAF8F3">Interface</text>
+<circle cx="60" cy="225" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="78" y="230" class="m" font-size="13" font-weight="400" fill="#3D446E">github actions</text>
+<circle cx="60" cy="278" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="78" y="283" class="m" font-size="13" font-weight="400" fill="#3D446E">git</text>
+<circle cx="170" cy="330" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="170" y="360" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">typescript</text>
+<circle cx="240" cy="330" r="16" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="14;24;14" dur="2.8s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.00s" repeatCount="indefinite"/></circle>
+<circle cx="240" cy="330" r="14" fill="#FAF8F3"/><circle cx="240" cy="330" r="7" fill="#C97A00"/>
+<text x="222" y="312" class="m" font-size="14" font-weight="700" text-anchor="end" fill="#111538">python</text>
+<circle cx="340" cy="280" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="340" y="260" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">pytorch</text>
+<circle cx="430" cy="280" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="430" y="310" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">tensorflow</text>
+<circle cx="520" cy="280" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="520" y="260" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">scikit-learn</text>
+<circle cx="620" cy="330" r="14" fill="#111538"/><circle cx="620" cy="330" r="7" fill="#FAF8F3"/>
+<text x="640" y="335" class="m" font-size="14" font-weight="400" fill="#3D446E">transformers</text>
+<circle cx="760" cy="280" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="760" y="310" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">xgboost</text>
+<circle cx="850" cy="280" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="850" y="260" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">shap</text>
+<circle cx="940" cy="280" r="14" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="0.35s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.35s" repeatCount="indefinite"/></circle>
+<circle cx="940" cy="280" r="12" fill="#FAF8F3" stroke="#15803D" stroke-width="4"/>
+<text x="940" y="310" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#111538">clip/siglip</text>
+<circle cx="340" cy="380" r="14" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="0.70s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.70s" repeatCount="indefinite"/></circle>
+<circle cx="340" cy="380" r="12" fill="#FAF8F3" stroke="#DC2626" stroke-width="4"/>
+<text x="340" y="410" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#111538">langchain</text>
+<circle cx="430" cy="380" r="14" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="1.05s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="1.05s" repeatCount="indefinite"/></circle>
+<circle cx="430" cy="380" r="12" fill="#FAF8F3" stroke="#DC2626" stroke-width="4"/>
+<text x="430" y="360" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#111538">tool calling</text>
+<circle cx="520" cy="380" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="520" y="410" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">multi-agent</text>
+<circle cx="760" cy="380" r="14" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="1.40s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="1.40s" repeatCount="indefinite"/></circle>
+<circle cx="760" cy="380" r="12" fill="#FAF8F3" stroke="#DC2626" stroke-width="4"/>
+<text x="760" y="410" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#111538">rag</text>
+<circle cx="850" cy="380" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="850" y="410" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">langsmith</text>
+<circle cx="940" cy="380" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="940" y="410" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">prompting</text>
+<circle cx="940" cy="500" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="940" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">embeddings</text>
+<circle cx="855" cy="500" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="855" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">openrouter</text>
+<circle cx="770" cy="500" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="770" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">groq</text>
+<circle cx="685" cy="500" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="685" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">hf inference</text>
+<circle cx="600" cy="500" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="600" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">qwen local</text>
+<circle cx="470" cy="600" r="14" fill="#111538"/><circle cx="470" cy="600" r="7" fill="#FAF8F3"/>
+<text x="470" y="632" class="m" font-size="14" font-weight="400" text-anchor="middle" fill="#3D446E">pgvector</text>
+<circle cx="160" cy="600" r="14" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="1.75s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="1.75s" repeatCount="indefinite"/></circle>
+<circle cx="160" cy="600" r="12" fill="#FAF8F3" stroke="#0284C7" stroke-width="4"/>
+<text x="160" y="580" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#111538">fastapi</text>
+<circle cx="240" cy="600" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="240" y="630" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">rest apis</text>
+<circle cx="320" cy="600" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="320" y="580" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">sse</text>
+<circle cx="395" cy="600" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="395" y="630" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">supabase</text>
+<circle cx="560" cy="600" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="560" y="580" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">postgresql</text>
+<circle cx="650" cy="600" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="650" y="630" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">chromadb</text>
+<circle cx="750" cy="600" r="16" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="14;24;14" dur="2.8s" begin="2.10s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="2.10s" repeatCount="indefinite"/></circle>
+<circle cx="750" cy="600" r="14" fill="#FAF8F3"/><circle cx="750" cy="600" r="7" fill="#C97A00"/>
+<text x="750" y="578" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#111538">sql</text>
+<circle cx="630" cy="670" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="630" y="700" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">forecasting</text>
+<circle cx="535" cy="670" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="535" y="700" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">etl</text>
+<circle cx="440" cy="670" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="440" y="700" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">power query</text>
+<circle cx="345" cy="670" r="14" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="2.45s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="2.45s" repeatCount="indefinite"/></circle>
+<circle cx="345" cy="670" r="12" fill="#FAF8F3" stroke="#EA580C" stroke-width="4"/>
+<text x="345" y="700" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#111538">power bi</text>
+<circle cx="175" cy="800" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="175" y="830" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">next.js</text>
+<circle cx="245" cy="800" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="245" y="830" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">react</text>
+<circle cx="330" cy="800" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="330" y="830" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">streamlit</text>
+<circle cx="415" cy="800" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="415" y="830" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">pyside6</text>
+<circle cx="500" cy="800" r="14" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.00s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="800" r="12" fill="#FAF8F3" stroke="#DB2777" stroke-width="4"/>
+<text x="500" y="830" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#111538">docker</text>
+<circle cx="700" cy="860" r="14" fill="none" stroke="#C97A00" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="0.35s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.35s" repeatCount="indefinite"/></circle>
+<circle cx="700" cy="860" r="12" fill="#FAF8F3" stroke="#DB2777" stroke-width="4"/>
+<text x="700" y="890" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#111538">vercel</text>
+<circle cx="790" cy="860" r="7" fill="#FAF8F3" stroke="#111538" stroke-width="3"/>
+<text x="790" y="890" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#3D446E">hf spaces</text>
+<text x="860" y="712" class="s" font-size="22" fill="#111538">Learning</text>
+<rect x="860" y="728" width="97" height="32" rx="16" fill="none" stroke="#15803D" stroke-width="2"/><text x="908.5" y="749" class="m" font-size="13" text-anchor="middle" fill="#111538">courses</text>
+<rect x="860" y="772" width="155" height="32" rx="16" fill="none" stroke="#15803D" stroke-width="2"/><text x="937.5" y="793" class="m" font-size="13" text-anchor="middle" fill="#111538">deeplearning.ai</text>
+<rect x="860" y="816" width="56" height="32" rx="16" fill="none" stroke="#15803D" stroke-width="2"/><text x="888.0" y="837" class="m" font-size="13" text-anchor="middle" fill="#111538">ibm</text>
+<rect x="860" y="860" width="155" height="32" rx="16" fill="none" stroke="#15803D" stroke-width="2"/><text x="937.5" y="881" class="m" font-size="13" text-anchor="middle" fill="#111538">iti mahara-tech</text>
+<rect x="0.5" y="0.5" width="1059" height="909" rx="14" fill="none" stroke="#D8D2C2" stroke-width="1"/>
+</svg>

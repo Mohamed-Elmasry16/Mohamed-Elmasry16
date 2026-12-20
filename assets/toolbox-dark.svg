@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 910" width="1060" height="910" role="img" aria-label="Toolbox as a metro map: lines are fields, stations are tools, rings are tools shared between lines">
+<title>Toolbox</title>
+<defs>
+  <style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s{font-family:Georgia,serif;font-style:italic}</style>
+  <linearGradient id="tbSky-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#050816"/><stop offset="50%" stop-color="#0A102B"/><stop offset="100%" stop-color="#060A1E"/></linearGradient><pattern id="tbGrid-dark" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#C7D2FE" stroke-opacity=".05"/></pattern>
+</defs>
+<rect width="1060" height="910" rx="14" fill="url(#tbSky-dark)"/><rect width="1060" height="910" rx="14" fill="url(#tbGrid-dark)"/><g><circle cx="48.5" cy="866.6" r="0.8" fill="#F3F1EA" opacity="0.15"/><circle cx="598.1" cy="563.1" r="1.2" fill="#F3F1EA" opacity="0.18"/><circle cx="502.1" cy="527.6" r="0.6" fill="#F3F1EA" opacity="0.22"/><circle cx="575.1" cy="618.3" r="0.6" fill="#F3F1EA" opacity="0.38"/><circle cx="158.0" cy="270.5" r="0.6" fill="#F3F1EA" opacity="0.43"/><circle cx="709.7" cy="262.0" r="0.6" fill="#F3F1EA" opacity="0.21"/><circle cx="363.3" cy="153.8" r="1.0" fill="#F3F1EA" opacity="0.42"/><circle cx="737.5" cy="742.3" r="1.0" fill="#F3F1EA" opacity="0.32"/><circle cx="272.3" cy="721.1" r="0.6" fill="#F3F1EA" opacity="0.46"/><circle cx="917.8" cy="680.5" r="0.8" fill="#F3F1EA" opacity="0.42"/><circle cx="763.4" cy="79.2" r="1.2" fill="#F3F1EA" opacity="0.18"/><circle cx="1019.1" cy="139.3" r="0.6" fill="#F3F1EA" opacity="0.44"/><circle cx="1037.7" cy="813.1" r="0.8" fill="#F3F1EA" opacity="0.3"/><circle cx="203.8" cy="835.0" r="0.6" fill="#F3F1EA" opacity="0.24"/><circle cx="607.3" cy="834.2" r="0.8" fill="#F3F1EA" opacity="0.49"/><circle cx="659.4" cy="635.4" r="0.6" fill="#F3F1EA" opacity="0.16"/><circle cx="154.6" cy="236.8" r="0.6" fill="#F3F1EA" opacity="0.36"/><circle cx="544.1" cy="19.6" r="0.6" fill="#F3F1EA" opacity="0.14"/><circle cx="276.5" cy="458.4" r="0.8" fill="#F3F1EA" opacity="0.38"/><circle cx="56.9" cy="857.9" r="0.8" fill="#F3F1EA" opacity="0.34"/><circle cx="686.2" cy="72.0" r="1.2" fill="#F3F1EA" opacity="0.28"/><circle cx="233.5" cy="411.6" r="1.0" fill="#F3F1EA" opacity="0.31"/><circle cx="909.6" cy="49.9" r="1.2" fill="#F3F1EA" opacity="0.28"/><circle cx="559.6" cy="276.5" r="1.2" fill="#F3F1EA" opacity="0.28"/><circle cx="223.2" cy="813.3" r="0.8" fill="#F3F1EA" opacity="0.46"/><circle cx="570.6" cy="778.5" r="0.6" fill="#F3F1EA" opacity="0.22"/><circle cx="858.8" cy="146.7" r="1.0" fill="#F3F1EA" opacity="0.44"/><circle cx="677.6" cy="588.2" r="0.8" fill="#F3F1EA" opacity="0.5"/><circle cx="493.2" cy="721.0" r="0.6" fill="#F3F1EA" opacity="0.34"/><circle cx="847.4" cy="210.1" r="1.0" fill="#F3F1EA" opacity="0.31"/><circle cx="583.2" cy="297.2" r="1.2" fill="#F3F1EA" opacity="0.32"/><circle cx="860.9" cy="152.7" r="0.6" fill="#F3F1EA" opacity="0.43"/><circle cx="688.0" cy="543.7" r="1.2" fill="#F3F1EA" opacity="0.27"/><circle cx="1016.7" cy="771.3" r="0.6" fill="#F3F1EA" opacity="0.23"/><circle cx="184.2" cy="249.6" r="0.8" fill="#F3F1EA" opacity="0.27"/><circle cx="141.7" cy="601.6" r="1.2" fill="#F3F1EA" opacity="0.39"/><circle cx="300.2" cy="858.5" r="0.8" fill="#F3F1EA" opacity="0.39"/><circle cx="451.5" cy="768.3" r="0.8" fill="#F3F1EA" opacity="0.42"/><circle cx="955.8" cy="78.2" r="0.6" fill="#F3F1EA" opacity="0.5"/><circle cx="515.9" cy="704.2" r="1.2" fill="#F3F1EA" opacity="0.41"/><circle cx="768.2" cy="208.9" r="0.6" fill="#F3F1EA" opacity="0.3"/><circle cx="802.9" cy="135.3" r="1.2" fill="#F3F1EA" opacity="0.29"/><circle cx="924.0" cy="807.3" r="0.8" fill="#F3F1EA" opacity="0.38"/><circle cx="825.8" cy="224.8" r="0.6" fill="#F3F1EA" opacity="0.31"/><circle cx="133.3" cy="113.8" r="1.0" fill="#F3F1EA" opacity="0.34"/><circle cx="447.0" cy="20.8" r="0.6" fill="#F3F1EA" opacity="0.17"/><circle cx="486.3" cy="84.6" r="1.2" fill="#F3F1EA" opacity="0.36"/><circle cx="339.3" cy="467.7" r="1.0" fill="#F3F1EA" opacity="0.21"/><circle cx="660.1" cy="315.6" r="0.6" fill="#F3F1EA" opacity="0.36"/><circle cx="38.8" cy="797.3" r="0.6" fill="#F3F1EA" opacity="0.24"/><circle cx="132.6" cy="534.9" r="0.8" fill="#F3F1EA" opacity="0.2"/><circle cx="97.9" cy="259.5" r="1.0" fill="#F3F1EA" opacity="0.49"/><circle cx="626.7" cy="728.4" r="0.8" fill="#F3F1EA" opacity="0.2"/><circle cx="382.3" cy="352.0" r="0.8" fill="#F3F1EA" opacity="0.29"/><circle cx="389.7" cy="330.6" r="1.0" fill="#F3F1EA" opacity="0.39"/><circle cx="377.5" cy="153.7" r="0.8" fill="#F3F1EA" opacity="0.48"/><circle cx="676.1" cy="608.3" r="1.2" fill="#F3F1EA" opacity="0.34"/><circle cx="53.5" cy="319.9" r="1.0" fill="#F3F1EA" opacity="0.45"/><circle cx="564.5" cy="571.4" r="1.2" fill="#F3F1EA" opacity="0.13"/><circle cx="922.3" cy="716.0" r="0.8" fill="#F3F1EA" opacity="0.45"/><circle cx="668.3" cy="589.8" r="0.6" fill="#F3F1EA" opacity="0.25"/><circle cx="830.6" cy="852.6" r="1.2" fill="#F3F1EA" opacity="0.17"/><circle cx="334.9" cy="834.1" r="0.6" fill="#F3F1EA" opacity="0.19"/><circle cx="719.2" cy="464.9" r="0.6" fill="#F3F1EA" opacity="0.21"/><circle cx="377.2" cy="677.6" r="1.2" fill="#F3F1EA" opacity="0.16"/><circle cx="639.1" cy="464.9" r="0.6" fill="#F3F1EA" opacity="0.23"/><circle cx="769.4" cy="521.0" r="1.2" fill="#F3F1EA" opacity="0.45"/><circle cx="694.5" cy="207.5" r="1.0" fill="#F3F1EA" opacity="0.45"/><circle cx="69.2" cy="582.9" r="1.0" fill="#F3F1EA" opacity="0.46"/><circle cx="298.8" cy="725.4" r="0.6" fill="#F3F1EA" opacity="0.44"/><circle cx="462.3" cy="48.7" r="1.2" fill="#F3F1EA" opacity="0.29"/><circle cx="874.7" cy="524.2" r="0.6" fill="#F3F1EA" opacity="0.12"/><circle cx="701.0" cy="448.7" r="1.0" fill="#F3F1EA" opacity="0.15"/><circle cx="47.4" cy="393.3" r="1.2" fill="#F3F1EA" opacity="0.43"/><circle cx="207.7" cy="456.3" r="0.8" fill="#F3F1EA" opacity="0.22"/><circle cx="361.2" cy="751.2" r="1.2" fill="#F3F1EA" opacity="0.32"/><circle cx="707.6" cy="801.1" r="1.0" fill="#F3F1EA" opacity="0.25"/><circle cx="1021.7" cy="780.1" r="1.2" fill="#F3F1EA" opacity="0.4"/><circle cx="691.2" cy="688.9" r="0.6" fill="#F3F1EA" opacity="0.23"/><circle cx="402.2" cy="241.9" r="0.6" fill="#F3F1EA" opacity="0.25"/><circle cx="23.8" cy="722.0" r="0.6" fill="#F3F1EA" opacity="0.33"/><circle cx="724.9" cy="146.2" r="1.0" fill="#F3F1EA" opacity="0.28"/><circle cx="716.1" cy="601.9" r="1.2" fill="#F3F1EA" opacity="0.2"/><circle cx="537.7" cy="764.4" r="1.2" fill="#F3F1EA" opacity="0.12"/><circle cx="379.3" cy="318.5" r="0.8" fill="#F3F1EA" opacity="0.37"/></g>
+<text x="32" y="64" class="s" font-size="46" fill="#F3F1EA">Toolbox</text>
+<text x="34" y="96" class="m" font-size="14" fill="#9AA5FF">lines are fields · stations are tools · rings are shared</text>
+<circle cx="640" cy="62" r="11" fill="#FFFFFF" stroke="#FFD43B" stroke-width="3"/><text x="660" y="67" class="m" font-size="14" fill="#F3F1EA">daily driver</text>
+<circle cx="790" cy="62" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/><text x="806" y="67" class="m" font-size="14" fill="#9AA5FF">in the kit</text>
+<circle cx="912" cy="62" r="12" fill="#FFFFFF"/><circle cx="912" cy="62" r="6" fill="#070B1E"/><text x="932" y="67" class="m" font-size="14" fill="#9AA5FF">shared</text>
+<path d="M60 190 L60.0 207.5 Q60 225 60.0 247.0 L60.0 256.0 Q60 278 60.0 289.0 L60.0 289.0 Q60 300 75.0 315.0 L75.0 315.0 Q90 330 112.0 330.0 L148.0 330.0 Q170 330 192.0 330.0 L240 330" fill="none" stroke="#FFD43B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 330 L274.4 295.6 Q290 280 312.0 280.0 L318.0 280.0 Q340 280 362.0 280.0 L408.0 280.0 Q430 280 452.0 280.0 L498.0 280.0 Q520 280 542.0 280.0 L548.0 280.0 Q570 280 585.6 295.6 L604.4 314.4 Q620 330 635.6 314.4 L654.4 295.6 Q670 280 692.0 280.0 L738.0 280.0 Q760 280 782.0 280.0 L828.0 280.0 Q850 280 872.0 280.0 L918.0 280.0 Q940 280 957.5 280.0 L975 280" fill="none" stroke="#4ADE80" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 400 L224.4 345.6 Q240 330 255.6 345.6 L274.4 364.4 Q290 380 312.0 380.0 L318.0 380.0 Q340 380 362.0 380.0 L408.0 380.0 Q430 380 452.0 380.0 L498.0 380.0 Q520 380 542.0 380.0 L548.0 380.0 Q570 380 585.6 364.4 L604.4 345.6 Q620 330 635.6 345.6 L654.4 364.4 Q670 380 692.0 380.0 L738.0 380.0 Q760 380 782.0 380.0 L828.0 380.0 Q850 380 872.0 380.0 L918.0 380.0 Q940 380 960.0 380.0 L960.0 380.0 Q980 380 995.0 395.0 L995.0 395.0 Q1010 410 1010.0 432.0 L1010.0 448.0 Q1010 470 995.0 485.0 L995.0 485.0 Q980 500 960.0 500.0 L960.0 500.0 Q940 500 918.0 500.0 L877.0 500.0 Q855 500 833.0 500.0 L792.0 500.0 Q770 500 748.0 500.0 L707.0 500.0 Q685 500 663.0 500.0 L622.0 500.0 Q600 500 585.0 500.0 L585.0 500.0 Q570 500 554.4 515.6 L470 600" fill="none" stroke="#FF6B6B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 600 L138.0 600.0 Q160 600 182.0 600.0 L218.0 600.0 Q240 600 262.0 600.0 L298.0 600.0 Q320 600 342.0 600.0 L373.0 600.0 Q395 600 417.0 600.0 L448.0 600.0 Q470 600 492.0 600.0 L538.0 600.0 Q560 600 582.0 600.0 L628.0 600.0 Q650 600 672.0 600.0 L750 600" fill="none" stroke="#38BDF8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750 600 L695.6 654.4 Q680 670 658.0 670.0 L652.0 670.0 Q630 670 608.0 670.0 L557.0 670.0 Q535 670 513.0 670.0 L462.0 670.0 Q440 670 418.0 670.0 L367.0 670.0 Q345 670 323.0 670.0 L300 670" fill="none" stroke="#FB923C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 800 L153.0 800.0 Q175 800 197.0 800.0 L223.0 800.0 Q245 800 267.0 800.0 L308.0 800.0 Q330 800 352.0 800.0 L393.0 800.0 Q415 800 437.0 800.0 L478.0 800.0 Q500 800 522.0 800.0 L528.0 800.0 Q550 800 565.6 815.6 L594.4 844.4 Q610 860 632.0 860.0 L678.0 860.0 Q700 860 722.0 860.0 L790 860" fill="none" stroke="#F472B6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="31.0" y="145" width="58" height="30" rx="15" fill="#FFD43B"/><text x="60.0" y="165" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#070B1E">Core</text>
+<rect x="985" y="265" width="41" height="30" rx="15" fill="#4ADE80"/><text x="1005.5" y="285" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#070B1E">ML</text>
+<rect x="72" y="385" width="92" height="30" rx="15" fill="#FF6B6B"/><text x="118.0" y="405" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#070B1E">AI &amp; LLM</text>
+<rect x="20" y="585" width="84" height="30" rx="15" fill="#38BDF8"/><text x="62.0" y="605" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#070B1E">Backend</text>
+<rect x="249" y="655" width="41" height="30" rx="15" fill="#FB923C"/><text x="269.5" y="675" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#070B1E">BI</text>
+<rect x="14" y="785" width="101" height="30" rx="15" fill="#F472B6"/><text x="64.5" y="805" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#070B1E">Interface</text>
+<circle cx="60" cy="225" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="78" y="230" class="m" font-size="13" font-weight="400" fill="#B8C0DC">github actions</text>
+<circle cx="60" cy="278" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="78" y="283" class="m" font-size="13" font-weight="400" fill="#B8C0DC">git</text>
+<circle cx="170" cy="330" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="170" y="360" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">typescript</text>
+<circle cx="240" cy="330" r="16" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="14;24;14" dur="2.8s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.00s" repeatCount="indefinite"/></circle>
+<circle cx="240" cy="330" r="14" fill="#FFFFFF"/><circle cx="240" cy="330" r="7" fill="#FFD43B"/>
+<text x="222" y="312" class="m" font-size="14" font-weight="700" text-anchor="end" fill="#FFFFFF">python</text>
+<circle cx="340" cy="280" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="340" y="260" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">pytorch</text>
+<circle cx="430" cy="280" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="430" y="310" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">tensorflow</text>
+<circle cx="520" cy="280" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="520" y="260" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">scikit-learn</text>
+<circle cx="620" cy="330" r="14" fill="#FFFFFF"/><circle cx="620" cy="330" r="7" fill="#070B1E"/>
+<text x="640" y="335" class="m" font-size="14" font-weight="400" fill="#B8C0DC">transformers</text>
+<circle cx="760" cy="280" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="760" y="310" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">xgboost</text>
+<circle cx="850" cy="280" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="850" y="260" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">shap</text>
+<circle cx="940" cy="280" r="14" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="0.35s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.35s" repeatCount="indefinite"/></circle>
+<circle cx="940" cy="280" r="12" fill="#FFFFFF" stroke="#4ADE80" stroke-width="4"/>
+<text x="940" y="310" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">clip/siglip</text>
+<circle cx="340" cy="380" r="14" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="0.70s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.70s" repeatCount="indefinite"/></circle>
+<circle cx="340" cy="380" r="12" fill="#FFFFFF" stroke="#FF6B6B" stroke-width="4"/>
+<text x="340" y="410" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">langchain</text>
+<circle cx="430" cy="380" r="14" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="1.05s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="1.05s" repeatCount="indefinite"/></circle>
+<circle cx="430" cy="380" r="12" fill="#FFFFFF" stroke="#FF6B6B" stroke-width="4"/>
+<text x="430" y="360" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">tool calling</text>
+<circle cx="520" cy="380" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="520" y="410" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">multi-agent</text>
+<circle cx="760" cy="380" r="14" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="1.40s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="1.40s" repeatCount="indefinite"/></circle>
+<circle cx="760" cy="380" r="12" fill="#FFFFFF" stroke="#FF6B6B" stroke-width="4"/>
+<text x="760" y="410" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">rag</text>
+<circle cx="850" cy="380" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="850" y="410" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">langsmith</text>
+<circle cx="940" cy="380" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="940" y="410" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">prompting</text>
+<circle cx="940" cy="500" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="940" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">embeddings</text>
+<circle cx="855" cy="500" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="855" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">openrouter</text>
+<circle cx="770" cy="500" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="770" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">groq</text>
+<circle cx="685" cy="500" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="685" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">hf inference</text>
+<circle cx="600" cy="500" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="600" y="530" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">qwen local</text>
+<circle cx="470" cy="600" r="14" fill="#FFFFFF"/><circle cx="470" cy="600" r="7" fill="#070B1E"/>
+<text x="470" y="632" class="m" font-size="14" font-weight="400" text-anchor="middle" fill="#B8C0DC">pgvector</text>
+<circle cx="160" cy="600" r="14" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="1.75s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="1.75s" repeatCount="indefinite"/></circle>
+<circle cx="160" cy="600" r="12" fill="#FFFFFF" stroke="#38BDF8" stroke-width="4"/>
+<text x="160" y="580" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">fastapi</text>
+<circle cx="240" cy="600" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="240" y="630" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">rest apis</text>
+<circle cx="320" cy="600" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="320" y="580" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">sse</text>
+<circle cx="395" cy="600" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="395" y="630" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">supabase</text>
+<circle cx="560" cy="600" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="560" y="580" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">postgresql</text>
+<circle cx="650" cy="600" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="650" y="630" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">chromadb</text>
+<circle cx="750" cy="600" r="16" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="14;24;14" dur="2.8s" begin="2.10s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="2.10s" repeatCount="indefinite"/></circle>
+<circle cx="750" cy="600" r="14" fill="#FFFFFF"/><circle cx="750" cy="600" r="7" fill="#FFD43B"/>
+<text x="750" y="578" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">sql</text>
+<circle cx="630" cy="670" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="630" y="700" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">forecasting</text>
+<circle cx="535" cy="670" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="535" y="700" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">etl</text>
+<circle cx="440" cy="670" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="440" y="700" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">power query</text>
+<circle cx="345" cy="670" r="14" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="2.45s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="2.45s" repeatCount="indefinite"/></circle>
+<circle cx="345" cy="670" r="12" fill="#FFFFFF" stroke="#FB923C" stroke-width="4"/>
+<text x="345" y="700" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">power bi</text>
+<circle cx="175" cy="800" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="175" y="830" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">next.js</text>
+<circle cx="245" cy="800" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="245" y="830" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">react</text>
+<circle cx="330" cy="800" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="330" y="830" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">streamlit</text>
+<circle cx="415" cy="800" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="415" y="830" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">pyside6</text>
+<circle cx="500" cy="800" r="14" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.00s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="800" r="12" fill="#FFFFFF" stroke="#F472B6" stroke-width="4"/>
+<text x="500" y="830" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">docker</text>
+<circle cx="700" cy="860" r="14" fill="none" stroke="#FFD43B" stroke-width="2.5"><animate attributeName="r" values="13;22;13" dur="2.8s" begin="0.35s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" begin="0.35s" repeatCount="indefinite"/></circle>
+<circle cx="700" cy="860" r="12" fill="#FFFFFF" stroke="#F472B6" stroke-width="4"/>
+<text x="700" y="890" class="m" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">vercel</text>
+<circle cx="790" cy="860" r="7" fill="#070B1E" stroke="#F3F1EA" stroke-width="3"/>
+<text x="790" y="890" class="m" font-size="13" font-weight="400" text-anchor="middle" fill="#B8C0DC">hf spaces</text>
+<text x="860" y="712" class="s" font-size="22" fill="#F3F1EA">Learning</text>
+<rect x="860" y="728" width="97" height="32" rx="16" fill="none" stroke="#A3E635" stroke-width="2"/><text x="908.5" y="749" class="m" font-size="13" text-anchor="middle" fill="#E3E6F0">courses</text>
+<rect x="860" y="772" width="155" height="32" rx="16" fill="none" stroke="#A3E635" stroke-width="2"/><text x="937.5" y="793" class="m" font-size="13" text-anchor="middle" fill="#E3E6F0">deeplearning.ai</text>
+<rect x="860" y="816" width="56" height="32" rx="16" fill="none" stroke="#A3E635" stroke-width="2"/><text x="888.0" y="837" class="m" font-size="13" text-anchor="middle" fill="#E3E6F0">ibm</text>
+<rect x="860" y="860" width="155" height="32" rx="16" fill="none" stroke="#A3E635" stroke-width="2"/><text x="937.5" y="881" class="m" font-size="13" text-anchor="middle" fill="#E3E6F0">iti mahara-tech</text>
+<rect x="0.5" y="0.5" width="1059" height="909" rx="14" fill="none" stroke="#242E5C" stroke-width="1"/>
+</svg>

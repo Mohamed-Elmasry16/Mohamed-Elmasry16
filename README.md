@@ -1,29 +1,24 @@
-# 👋 Hi, I’m Mohamed Waleed  
-**Data Scientist | AI & Machine Learning Engineer**  
-*Building intelligent systems from fundamentals to real-world impact*
+# Mohamed Waleed
 
----
+AI Engineer — LLMs, RAG Systems, Vision-Language Models & Full-Stack AI Products
 
-## 🧠 About Me  
-Computer Science graduate focused on **Data Science, ML, and LLMs**. I build models **from scratch** to understand how and why they work. Passionate about interpretable systems and turning data into insights.
+## Featured Engineering Work
 
-## 🔧 Tech Stack  
-`Python` `SQL` `PyTorch` `TensorFlow` `Scikit-learn` `Pandas` `NumPy` `PostgreSQL` `Tableau`
+| Project | Core Focus / Engineering Value | Tech Stack | Live Demo |
+|---|---|---|---|
+| [vlm-ensemble-osr](https://github.com/Mohamed-Elmasry16/vlm-ensemble-osr) | Reliability-weighted VLM fusion for open-set recognition | PyTorch, CLIP, SigLIP, EVA02, DINOv3 | — |
+| [Recovera-Copilot-](https://github.com/Mohamed-Elmasry16/Recovera-Copilot-) | Natural-language revenue analytics with validated SQL | FastAPI, Next.js, PostgreSQL, LLM agents | [Live demo](https://recovera-copilot.vercel.app) |
+| [LLM-from-scratch](https://github.com/Mohamed-Elmasry16/LLM-from-scratch) | GPT-style model implementation, training and inference | PyTorch, GPT-2, tiktoken | — |
+| [Estatio-AI](https://github.com/Mohamed-Elmasry16/Estatio-AI) | Property data pipelines, valuation and hybrid search | Python, PostgreSQL, pgvector, TypeScript | — |
+| [Advanced-RAG-Pipeline](https://github.com/Mohamed-Elmasry16/Advanced-RAG-Pipeline) | Document retrieval and grounded answer generation | LangChain, ChromaDB, Sentence Transformers, Groq | — |
+| [Telecom_churn_project](https://github.com/Mohamed-Elmasry16/Telecom_churn_project) | Churn scoring with a local natural-language interface | XGBoost, FastAPI, Streamlit, Qwen | — |
 
-## 🚀 Highlights  
-- Built and trained a **GPT-style LLM from scratch**  
-- Loaded **OpenAI GPT-2 pretrained weights** into custom PyTorch architecture  
-- Developed CNNs with **98%+ accuracy** on MNIST  
-- Strong hands-on experience in end-to-end ML projects  
+## Core Technical Stack
 
-## 🎓 Background  
-- B.Sc. in Computer Science — El Shorouk Academy  
-- Virtual Data Analyst Intern — Deloitte Australia (Forage)  
-- Certified by DataCamp, Coursera, IBM, HackerRank  
+- **AI & ML** — PyTorch, LLMs, RAG, vision-language models, scikit-learn, XGBoost
+- **Backend & Data** — Python, FastAPI, PostgreSQL, pgvector, ChromaDB
+- **Frontend & Cloud** — TypeScript, React, Next.js, Vercel, Supabase
 
-## 🎯 Seeking  
-Entry-level roles in **Data Science**, **Machine Learning**, or **AI Engineering** to solve real problems and grow.
+## Connect
 
----
-
-*Explore my repositories below. I believe the best way to learn is to build, test, and explain.*
+[LinkedIn](https://www.linkedin.com/in/mohamedwaleed-data/) · [Email](mailto:mwezzat16@gmail.com)

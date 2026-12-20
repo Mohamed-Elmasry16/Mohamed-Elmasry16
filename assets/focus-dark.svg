@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-label="Core Engineering Focus Areas">
+  <rect width="900" height="156" fill="transparent" />
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="287" height="155" rx="10" fill="#131820" stroke="#262E3A" stroke-width="1" />
+    <rect x="20" y="20" width="28" height="2.5" rx="1.25" fill="#E05A33" />
+    <text x="20" y="42" fill="#E05A33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">01 / VISION &amp; RESEARCH</text>
+    <text x="20" y="68" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Open-Set &amp; VLM Ensembles</text>
+    <text x="20" y="95" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Training-free CLIP + SigLIP + EVA02</text>
+    <text x="20" y="114" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">fusion &amp; DINOv3 evaluation on</text>
+    <text x="20" y="133" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Semantic Shift Benchmarks (SSB).</text>
+  </g>
+  <g transform="translate(306, 0)">
+    <rect x="0.5" y="0.5" width="287" height="155" rx="10" fill="#131820" stroke="#262E3A" stroke-width="1" />
+    <rect x="20" y="20" width="28" height="2.5" rx="1.25" fill="#1FA97C" />
+    <text x="20" y="42" fill="#1FA97C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">02 / LLMs, RAG &amp; AGENTS</text>
+    <text x="20" y="68" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Grounded AI Pipelines</text>
+    <text x="20" y="95" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">GPT transformers from scratch,</text>
+    <text x="20" y="114" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">hybrid pgvector/ChromaDB RAG,</text>
+    <text x="20" y="133" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">and validated Text-to-SQL agents.</text>
+  </g>
+  <g transform="translate(612, 0)">
+    <rect x="0.5" y="0.5" width="287" height="155" rx="10" fill="#131820" stroke="#262E3A" stroke-width="1" />
+    <rect x="20" y="20" width="28" height="2.5" rx="1.25" fill="#58A6FF" />
+    <text x="20" y="42" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">03 / FULL-STACK AI</text>
+    <text x="20" y="68" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Production Web &amp; Data</text>
+    <text x="20" y="95" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">End-to-end FastAPI, Next.js, and</text>
+    <text x="20" y="114" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">PostgreSQL/Supabase products</text>
+    <text x="20" y="133" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">with live cloud deployments.</text>
+  </g>
+</svg>
